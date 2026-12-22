@@ -1,6 +1,6 @@
 # Designing an Enterprise Agentic AI Scheduler in n8n
 
-#### This repository presents  step-by-step process of how an Agentic AI Scheduler for enterprise application was desined in n8n. 
+#### This repository presents  step-by-step process of how an Agentic AI Scheduler for enterprise application was designed in n8n. 
 
 #### The repository is designed for AI Architects that prefers to follow the low-code alternative for Agentic AI integration in the enterprise offered by n8b. 
 
