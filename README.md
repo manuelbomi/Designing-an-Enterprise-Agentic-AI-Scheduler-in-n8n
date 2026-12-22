@@ -65,7 +65,7 @@ AI Agent:
 
 ## Design Procedures in n8n
 
-#### To commennce designing the Agent in n8n, follow the set of procedures below:
+#### To commence designing the Agent in n8n, follow the set of procedures below:
 
 #### Start with the primer workflow here: https://github.com/manuelbomi/An-Enterprise-Agentic-AI-Primer-with-n8n  and remove the calculator component:
 
